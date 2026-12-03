@@ -65,7 +65,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--orange); outlin
 .hero h1 br { display: block; }
 .hero-sub {
   margin: 0;
-  max-width: 46ch;
+  max-width: 46em;
   font-size: clamp(1.05rem, 1.5vw, 1.3rem);
   line-height: 1.5;
   color: var(--soft);
